@@ -1,0 +1,643 @@
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f7fb;
+  color: #0f172a;
+}
+
+.container {
+  width: 90%;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.section {
+  padding: 100px 0;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  background: rgba(2, 14, 41, 0.95);
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.logo-area img {
+  width: 180px;
+}
+
+nav {
+  display: flex;
+  gap: 35px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #d4af37;
+}
+
+.btn-whatsapp-top {
+  background: linear-gradient(135deg, #d4af37, #f4d76b);
+  color: #0f172a;
+  padding: 14px 25px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+.btn-whatsapp-top:hover {
+  transform: translateY(-3px);
+}
+
+.menu-mobile {
+  display: none;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.mobile-nav {
+  display: none;
+  flex-direction: column;
+  background: #06142f;
+  padding: 20px;
+}
+
+.mobile-nav a {
+  color: white;
+  text-decoration: none;
+  padding: 12px 0;
+}
+
+.mobile-nav.active {
+  display: flex;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  min-height: 100vh;
+
+  padding-top: 140px;
+
+  background:
+    linear-gradient(rgba(0, 10, 35, 0.85), rgba(0, 10, 35, 0.9)),
+    url('./images/hero.jpg');
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero-text {
+  flex: 1;
+  color: white;
+}
+
+.mini-title {
+  color: #d4af37;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero-text h1 {
+  font-size: 4rem;
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  color: #dbe4ff;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.btn-primary,
+.btn-outline {
+  padding: 18px 30px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #d4af37, #f4d76b);
+  color: #0f172a;
+}
+
+.btn-outline {
+  border: 2px solid #d4af37;
+  color: white;
+}
+
+.btn-primary:hover,
+.btn-outline:hover {
+  transform: translateY(-4px);
+}
+
+.hero-image img {
+  width: 500px;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* TITULOS */
+.section-title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-title span {
+  color: #d4af37;
+  font-weight: bold;
+}
+
+.section-title h2 {
+  font-size: 2.8rem;
+  margin-top: 10px;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px 30px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #041b48;
+  color: #d4af37;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.card h3 {
+  margin-bottom: 15px;
+}
+
+.card p {
+  line-height: 1.7;
+  color: #475569;
+}
+
+/* SOBRE */
+.about {
+  background: white;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.about-image,
+.about-text {
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 25px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+.about-text span {
+  color: #d4af37;
+  font-weight: bold;
+}
+
+.about-text h2 {
+  font-size: 3rem;
+  margin: 20px 0;
+}
+
+.about-text p {
+  line-height: 1.9;
+  margin-bottom: 20px;
+  color: #475569;
+}
+
+/* DIFERENCIAIS */
+.diferenciais {
+  background: linear-gradient(135deg, #041b48, #071d44);
+  color: white;
+}
+
+.diferenciais-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.diferencial-card {
+  background: rgba(255,255,255,0.08);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.4s;
+}
+
+.diferencial-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255,255,255,0.12);
+}
+
+.diferencial-card i {
+  font-size: 45px;
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+/* CONTATO */
+.contact-form {
+  max-width: 700px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid #dbe4ff;
+  font-size: 1rem;
+}
+
+.contact-form textarea {
+  min-height: 180px;
+  resize: none;
+}
+
+.contact-form button {
+  background: linear-gradient(135deg, #d4af37, #f4d76b);
+  border: none;
+  padding: 18px;
+  border-radius: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  transform: translateY(-4px);
+}
+
+/* WHATSAPP */
+.whatsapp-icon {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #25D366;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 35px;
+  cursor: pointer;
+  z-index: 999;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.whatsapp-box {
+  position: fixed;
+  bottom: 100px;
+  right: 20px;
+  width: 320px;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+  z-index: 999;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+
+  transition: 0.3s;
+}
+
+.whatsapp-box.active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.whatsapp-header {
+  background: #25D366;
+  color: white;
+  padding: 15px;
+}
+
+.whatsapp-body {
+  padding: 20px;
+}
+
+.whatsapp-button {
+  display: block;
+  margin: 15px;
+  background: #25D366;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+  background: #020d24;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+/* ANIMAÇÕES */
+.reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: 1s;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVO */
+@media (max-width: 1100px) {
+
+  nav,
+  .btn-whatsapp-top {
+    display: none;
+  }
+
+  .menu-mobile {
+    display: block;
+  }
+
+  .hero-content,
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 2.8rem;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero-image img {
+    width: 320px;
+  }
+
+  .about-text h2,
+  .section-title h2 {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .hero-text h1 {
+    font-size: 2.2rem;
+  }
+
+  .btn-primary,
+  .btn-outline {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .whatsapp-box {
+    width: calc(100% - 40px);
+  }
+}
+```
+
+---
+
+# script.js
+
+```javascript
+// MENU MOBILE
+function toggleMenu() {
+  const menu = document.getElementById('mobileNav');
+  menu.classList.toggle('active');
+}
+
+// WHATSAPP
+function toggleWhatsapp() {
+  const box = document.getElementById('whatsappBox');
+  box.classList.toggle('active');
+}
+
+// ANIMAÇÃO AO ROLAR
+function revealElements() {
+  const reveals = document.querySelectorAll('.reveal');
+
+  reveals.forEach((element) => {
+    const windowHeight = window.innerHeight;
+    const elementTop = element.getBoundingClientRect().top;
+
+    if (elementTop < windowHeight - 100) {
+      element.classList.add('active');
+    }
+  });
+}
+
+window.addEventListener('scroll', revealElements);
+window.addEventListener('load', revealElements);
+
+// FORMULÁRIO EMAILJS
+function enviarMensagem(event) {
+  event.preventDefault();
+
+  const nome = document.getElementById('nome').value;
+  const email = document.getElementById('email').value;
+  const mensagem = document.getElementById('mensagem').value;
+
+  const botao = document.querySelector('.contact-form button');
+
+  botao.innerText = 'Enviando...';
+
+  emailjs.send(
+    'SEU_SERVICE_ID',
+    'SEU_TEMPLATE_ID',
+    {
+      nome: nome,
+      email: email,
+      mensagem: mensagem,
+    }
+  )
+  .then(() => {
+    botao.innerText = 'ENVIAR MENSAGEM';
+
+    alert('Mensagem enviada com sucesso!');
+
+    document.querySelector('.contact-form').reset();
+  })
+  .catch((erro) => {
+    botao.innerText = 'ENVIAR MENSAGEM';
+
+    alert('Erro ao enviar email.');
+
+    console.log(erro);
+  });
+}
+```
+
+---
+
+# Estrutura de Pastas
+
+```bash
+projeto/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+└── images/
+    ├── logo.png
+    ├── hero.jpg
+    └── escritorio.jpg
+```
+
+---
+
+# Como usar sua logo
+
+1. Pegue a imagem da logo que você enviou.
+2. Renomeie para:
+
+```bash
+logo.png
+```
+
+3. Coloque dentro da pasta:
+
+```bash
+images/
+```
+
+---
+
+# Como colocar no ar
+
+Você pode publicar gratuitamente usando:
+
+* GitHub
+* Vercel
+
+Fluxo:
+
+1. Criar repositório no GitHub
+2. Enviar os arquivos
+3. Entrar na Vercel
+4. Importar projeto
+5. Deploy
+
+Seu site ficará online com domínio:
+
+```bash
+acs-contabilidade.vercel.app
+```
